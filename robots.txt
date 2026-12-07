@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fujimiyayuto.github.io/sitemap.xml
